@@ -1,0 +1,1 @@
+I am trying to make all of the art in stick figures. I am going for a very robust art style to make it more hilarious at how ridiculous this game is.
