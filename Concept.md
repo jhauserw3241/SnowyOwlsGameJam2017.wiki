@@ -1,0 +1,1 @@
+The story line of this game will be about a CEO who gets turned into various animals by a wizard for using business practices that hurt the environment. The CEO then has to traverse a poisoned world with water levels rising. There might be something chasing the CEO, but I haven't thought of a good way to integrate that into the story line.
